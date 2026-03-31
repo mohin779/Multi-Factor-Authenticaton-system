@@ -1,0 +1,12 @@
+# Python Dependencies for Hash Service
+# This file contains all Python packages required for the hashing service
+# Install using: pip install -r requirements.txt
+
+# Password hashing library
+bcrypt>=4.0.1
+
+# Standard library modules (included with Python)
+# - hashlib (SHA-256)
+# - json
+# - sys
+

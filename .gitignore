@@ -1,0 +1,28 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Builds
+dist/
+build/
+client/dist/
+server/build/
+
+# Logs
+*.log
+
+# Env files (keep examples)
+.env
+.env.*
+!client/env.example
+
+# Local runtime data
+uploads/
+*.db
+*.sqlite
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
